@@ -29,7 +29,7 @@ O laboratório iniciou com uma topologia de rede base previamente provisionada n
 | Dia | Tema | Principais Serviços | Status |
 | :--- | :--- | :--- | :--- |
 | [**Dia 01**](./dia-01/README.md) | **Construindo a Base:** 3 camadas, Multi-AZ e desacoplamento | VPC, ALB, EC2, SQS, DynamoDB, IAM | Concluído |
-| **Dia 02** | **Segurança e Escalabilidade:** Elasticidade, CDN e gestão de segredos | Auto Scaling Group, CloudFront, SQS DLQ, SSM Parameter Store, Session Manager | Em andamento |
+| [**Dia 02**](./dia-02/README.md) || **Segurança e Escalabilidade:** Elasticidade, CDN e gestão de segredos | Auto Scaling Group, CloudFront, SQS DLQ, SSM Parameter Store, Session Manager | Concluído |
 | **Dia 03** | **Observabilidade e Operação:** Monitoramento, alertas e resiliência | CloudWatch, SNS, Restrição ALB/CloudFront, Scaling por Backlog SQS, Cost Anomaly Detection | Em andamento |
 
 ---
