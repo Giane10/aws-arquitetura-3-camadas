@@ -86,6 +86,11 @@ Para comprovar a alta disponibilidade e a tolerância a falhas da arquitetura, f
 
 ---
 
-## 🔒 Próximos Passos (Dia 03)
+## Próximos Passos (Dia 03: Operação, Observabilidade e Segurança)
 
-* Aplicar restrição de rede no Security Group do Application Load Balancer utilizando a Prefix List gerenciada `com.amazonaws.global.cloudfront.origin-facing` e validação de cabeçalho customizado para bloquear o acesso direto ao DNS do ALB, garantindo que todo o tráfego passe obrigatoriamente pelo Amazon CloudFront.
+Com a arquitetura base implementada, escalável e auto-recuperável, o foco da próxima etapa muda da criação de infraestrutura para a **operação em produção, testes de caos e fechamento de lacunas críticas**:
+
+* **Observabilidade e Alertas Proativos:** Criação de painéis de monitoramento com métricas visíveis no **Amazon CloudWatch** e configuração de notificações automáticas por e-mail via **Amazon SNS** para identificar falhas sem depender de acompanhamento manual no console.
+* **Engenharia do Caos (Testes de Falha):** Simulação intencional de incidentes para observar o comportamento autônomo da arquitetura, analisar a causa raiz e aplicar apenas as correções que realmente agregam resiliência.
+* **Endurecimento de Segurança (Perímetro do ALB):** Restrição do Security Group do **Application Load Balancer** utilizando a *Managed Prefix List* do **Amazon CloudFront**, bloqueando o acesso direto ao DNS do balanceador pela internet (desafio pendente desta etapa).
+* **Resiliência de Dados e Otimização de Custos:** Implementação de estratégia de backup e proteção de dados no **Amazon DynamoDB**, aliada à revisão de custos da infraestrutura ativa.
