@@ -71,16 +71,6 @@ Como fechamento do projeto, foi mapeado um *roadmap* de evolução para adaptar 
 
 ---
 
-## 📁 Estrutura do Repositório
-
-```text
-├── dia-01/          # Documentação, diagrama e evidências do Dia 01 (Base Multi-AZ e Desacoplamento)
-├── dia-02/          # Documentação, diagrama e evidências do Dia 02 (Segurança, CDN e Auto Scaling)
-├── dia-03/          # Documentação, diagrama e evidências do Dia 03 (Observabilidade, Resiliência e FinOps)
-└── README.md        # Visão geral consolidada do projeto
-```
-
----
 
 ## 🔒 Higiene de Segurança e Créditos
 
